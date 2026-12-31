@@ -161,7 +161,7 @@
 <use href="#car" x="369"/><circle cx="488" cy="19" r="3" fill="white"/></g></g>
 <path stroke="#090e23" stroke-width="8" d="M0 297H1080"/><path stroke="#090e23" stroke-width="20" d="M0 315H1080"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="white">
-<text x="59" y="61" font-size="18" letter-spacing="4" fill="#a4f3ef" font-weight="600">BACKEND  /  AI SERVICES</text>
-<text x="55" y="137" font-weight="700" font-size="72" letter-spacing="-3">Hi, I’m Sohyun<tspan fill="#8af5e0">.</tspan></text>
+<text x="59" y="61" font-family="Consolas, Menlo, monospace" font-size="19" letter-spacing="3" fill="#a4f3ef" font-weight="600">BACKEND  /  AI SERVICES</text>
+<text x="55" y="137" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="74" letter-spacing="-2">Hi, I’m <tspan font-style="italic">Sohyun</tspan><tspan fill="#8af5e0">.</tspan></text>
 <text x="60" y="182" font-size="23" fill="#ece4ff">Python   ·   Django   ·   REST APIs</text>
 </g></g></svg>
