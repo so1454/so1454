@@ -1,26 +1,26 @@
-<hr>
+![Sohyun — Backend and AI Services · Python, Django, REST APIs](./night.svg)
 
+I build web services that turn data and AI responses into useful next steps.
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=28&height=130&width=1500&animation=fadeIn)
+**SSAFY** · 16th cohort &nbsp; / &nbsp; **Focus** · API design, data validation and AI integration
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi+there,+I'm+Sohyun.;I'm+Currently+learning+All+Things+"Data".;And+I'm+Currently+learning+"Spring".;I'm+interested+in+"Web".;Thanks+for+coming+to+my+git+hub+😊&size=45&font=Abril+Fatface&center=true&color=ffc300&height=100&vCenter=true&width=1000)](https://git.io/typing-svg)
+## Selected projects
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Nice+too+meet+you.;MachineLearning,+and+DeepLearning.;I+want+to+learn+more.;Html+CSS+and+JavaScript.;thank+you.&size=35&font=Abril+Fatface&center=true&color=ffd60a&height=40&vCenter=true&width=1000)](https://git.io/typing-svg)
+| Project | What I worked on |
+| :--- | :--- |
+| **StartFit** | **Startup idea analysis** · Separated missing answers from “no” in the intake flow, restored drafts and flagged uncertain funding eligibility. |
+| **BOOKSCAPE AI** | **Book discovery** · Validated Django forms and handled model refusals and failed requests through a FastAPI proxy. |
+| **FRAME** | **Film analytics** · Grouped film and series data and chose chart types to make comparisons easier to read. |
 
-<hr>
+## Public repositories
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=so1454&hide=contribs,prs&show_icons=true&title_color=ffc300&icon_color=ffd60a&text_color=ffffff&bg_color=000814&border_radius=7)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=so1454&layout=compact&title_color=ffc300&text_color=ffffff&bg_color=000814&border_radius=7)](https://github.com/anuraghazra/github-readme-stats)
+- [**Select Astarica**](https://github.com/so1454/Select_Astarica) · Image dataset quality dashboard using annotation coverage. `Java` `Flask` `MySQL`
+- [**OTT Service**](https://github.com/so1454/OTT-Service) · Video discovery, playlists and community reviews. `Java`
+- [**AlgoRhythm**](https://github.com/so1454/AlgoRhythm) · Weekly algorithm study and solutions. `Python`
 
+## Toolkit
 
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.cyclic.app/graph?username=so1454&bg_color=000814&color=ffd60a&title_color=ffc300&line=ffd60a&point=ffd60a&radius=7.5)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-
-
-<h4 align="center">Languages and Tools:</h4>
-<p align="center"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
-
-
+**Backend** · Python, Django, Django REST Framework, Java<br>
+**Data** · MySQL, SQLite, JSON, JSONL<br>
+**Frontend** · JavaScript, Vue.js, Bootstrap<br>
+**Collaboration** · Git, GitHub, GitLab, Jira
