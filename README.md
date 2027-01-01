@@ -16,19 +16,19 @@ Python으로 데이터를 수집하고, 추천 로직을 설계해 웹 서비스
 </tr>
 <tr>
 <td align="center" valign="middle" width="88"><img src="./assets/projects/readio.svg" width="52" alt="Readio"></td>
-<td valign="middle"><strong>Readio</strong> · SSAFY PJT 07 · 개인 확장<br>
+<td valign="middle"><strong><a href="https://github.com/so1454/Readio">Readio</a></strong> · SSAFY PJT 07 · 개인 확장<br>
 도서 추천 흐름을 기획하고 사용자 화면을 검수했습니다. 서재와 요청 이력을 반영해 책을 추천하고 추천 이유를 음성으로 제공합니다.<br>
 <code>Django</code> <code>FastAPI</code> <code>SQLite</code></td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="88"><img src="./assets/projects/ondo.svg" width="64" alt="ondo"></td>
-<td valign="middle"><strong>ondo · 온도</strong> · SSAFY PJT 11 · 개인 확장<br>
+<td valign="middle"><strong><a href="https://github.com/so1454/ondo">ondo · 온도</a></strong> · SSAFY PJT 11 · 개인 확장<br>
 채용 데이터 분석 대시보드를 기획하고 화면을 설계했습니다. 교육용 공고 1만 건을 산업·경력별로 비교하고 분석 차트를 게시글에 첨부할 수 있습니다.<br>
 <code>Vue 3</code> <code>FastAPI</code> <code>Pandas</code> <code>Chart.js</code> <code>ECharts</code></td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="88"><img src="./assets/projects/startfit.png" width="52" alt="StartFit"></td>
-<td valign="middle"><strong>StartFit</strong> · SSAFY PJT 13 · 팀장 · <a href="https://youtu.be/qeGcGxjaamI">시연 영상 ↗</a><br>
+<td valign="middle"><strong><a href="https://github.com/so1454/13-StartFit">StartFit</a></strong> · SSAFY PJT 13 · 팀장 · <a href="https://youtu.be/qeGcGxjaamI">시연 영상 ↗</a><br>
 K-Startup 공고 수집·갱신과 임베딩 처리를 맡고, 창업 리스크 진단과 지원사업 추천 로직을 구현했습니다.<br>
 <code>Django</code> <code>Vue.js</code></td>
 </tr>
