@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>AlgoRhythm</title>
+  <rect width="64" height="64" rx="16" fill="#171d38"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 22 8 32l9 10m30-20 9 10-9 10" stroke="#a9bcff"/>
+    <path d="M21 32h5l4-15 5 30 4-15h4" stroke="#6ce3c2"/>
+  </g>
+</svg>
