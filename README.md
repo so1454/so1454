@@ -21,6 +21,12 @@ Python으로 데이터를 수집하고, 추천 로직을 설계해 웹 서비스
 <code>Django</code> <code>FastAPI</code> <code>SQLite</code></td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="88"><img src="./assets/projects/ondo.svg" width="64" alt="ondo"></td>
+<td valign="middle"><strong>ondo · 온도</strong> · SSAFY PJT 11 · 개인 확장<br>
+채용 데이터 분석 대시보드를 기획하고 화면을 설계했습니다. 교육용 공고 1만 건을 산업·경력별로 비교하고 분석 차트를 게시글에 첨부할 수 있습니다.<br>
+<code>Vue 3</code> <code>FastAPI</code> <code>Pandas</code> <code>Chart.js</code> <code>ECharts</code></td>
+</tr>
+<tr>
 <td align="center" valign="middle" width="88"><img src="./assets/projects/startfit.png" width="52" alt="StartFit"></td>
 <td valign="middle"><strong>StartFit</strong> · SSAFY PJT 13 · 팀장 · <a href="https://youtu.be/qeGcGxjaamI">시연 영상 ↗</a><br>
 K-Startup 공고 수집·갱신과 임베딩 처리를 맡고, 창업 리스크 진단과 지원사업 추천 로직을 구현했습니다.<br>
