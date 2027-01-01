@@ -9,6 +9,21 @@ Python으로 데이터를 수집하고, 추천 로직을 설계해 웹 서비스
 
 <table>
 <tr>
+<td colspan="2">
+
+### [기획이음 · 공공서비스 기획 도우미 ↗](https://github.com/so1454/public-Plan-Ieum)
+
+**SSAFY AI 코어 프로젝트 3회차** · 개인 프로젝트 · 서비스 기획 및 에이전트 실행 검증
+
+<a href="https://github.com/so1454/public-Plan-Ieum"><img src="https://raw.githubusercontent.com/so1454/public-Plan-Ieum/main/docs/images/01-home.png" alt="기획이음의 기획 대화와 프로젝트 선택 화면" width="100%"></a>
+
+`Python` `FastAPI` `LangGraph` `SQLite` `SSAFY GMS`
+
+LangGraph로 정부24·KOSIS·KCI 자료 조회부터 기획서와 작업 일정 생성까지 연결했습니다. 실행 로그로 도구 호출과 재계획 과정을 검증했습니다.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Readio · 개인화 도서 추천
