@@ -2,22 +2,42 @@
 
 ## About Me
 
-**백엔드와 AI 서비스를 개발하는 소현입니다.**<br>
-사용자의 답변을 정확히 해석하고, 추천 결과와 함께 확인이 필요한 조건을 안내하는 서비스를 만듭니다.
+**백엔드와 AI 서비스를 개발하는 소현입니다.** · SSAFY 16기<br>
+Python으로 데이터를 수집하고, 추천 로직을 설계해 웹 서비스에 연결합니다.
 
-**SSAFY 16기** · 백엔드 개발 · AI 서비스 연동
+## Featured Projects
 
-## Featured Project
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img align="right" width="112" alt="" src="./assets/startfit.svg" />
+### Readio · 개인화 도서 추천
 
-### StartFit　·　창업 아이디어 분석
-**신청 조건이 불분명한 지원사업은 어떻게 안내할까?**<br>
-미응답과 ‘아니요’를 구분해 입력을 처리하고, 추가 확인이 필요한 신청 조건을 표시했습니다.
+**PJT 07 개인 확장** · 서비스 기획과 UX 설계, 추천 기준 설계
 
-![Django](https://img.shields.io/badge/Django-161B33?style=flat&logo=django&logoColor=44B78B) ![Vue.js](https://img.shields.io/badge/Vue.js-161B33?style=flat&logo=vuedotjs&logoColor=4FC08D) ![AI](https://img.shields.io/badge/AI-161B33?style=flat)
+<img src="./assets/readio-home.jpg" alt="리디오 홈의 기분 선택과 맞춤 도서 추천" width="100%">
 
-<br clear="right" />
+`Django` `FastAPI` `SQLite` `Kakao API`
+
+코사인 유사도와 서재·요청 이력으로 추천 순위를 정합니다. OpenAI·Gemini 연동으로 추천 이유 낭독과 표지 분석을 지원합니다.
+
+</td>
+<td width="50%" valign="top">
+
+### StartFit · 창업 아이디어 분석
+
+**PJT 13 팀장** · 서비스 기획과 백엔드 개발, [영상 제작 ↗](https://youtu.be/qeGcGxjaamI)
+
+<img src="./assets/startfit-programs.png" alt="스타트핏 지원사업 추천 근거와 신청 조건 확인 화면" width="100%">
+
+`Django` `Vue.js` `K-Startup`
+
+K-Startup 공고 수집·갱신과 임베딩 처리를 맡았습니다. 창업 리스크 진단과 신청 자격 판정, 지원사업 추천 로직을 구현했습니다.
+
+</td>
+</tr>
+</table>
+
 
 ## Public Repositories
 
@@ -31,7 +51,7 @@
 
 **백엔드**
 
-![Python](https://img.shields.io/badge/Python-161B33?style=for-the-badge&logo=python&logoColor=FFD43B) ![Django](https://img.shields.io/badge/Django-161B33?style=for-the-badge&logo=django&logoColor=44B78B) ![DRF](https://img.shields.io/badge/DRF-161B33?style=for-the-badge&logo=django&logoColor=44B78B) ![Java](https://img.shields.io/badge/Java-161B33?style=for-the-badge&logo=openjdk&logoColor=FFA65D)
+![Python](https://img.shields.io/badge/Python-161B33?style=for-the-badge&logo=python&logoColor=FFD43B) ![Django](https://img.shields.io/badge/Django-161B33?style=for-the-badge&logo=django&logoColor=44B78B) ![FastAPI](https://img.shields.io/badge/FastAPI-161B33?style=for-the-badge&logo=fastapi&logoColor=50D4B3) ![DRF](https://img.shields.io/badge/DRF-161B33?style=for-the-badge&logo=django&logoColor=44B78B) ![Java](https://img.shields.io/badge/Java-161B33?style=for-the-badge&logo=openjdk&logoColor=FFA65D)
 
 **데이터베이스**
 
